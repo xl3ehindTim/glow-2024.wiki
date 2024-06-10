@@ -6,6 +6,19 @@ The spotlight in use is comprised of 4 channels, each necessary to create our co
 3. Green
 4. Blue
 
-This means that it is important to put the spotlight into DMX mode by pressing mode until you see "d 0 0 1" and then changing input until you see 4 channels.
+This is programmed by using the [DmxMaster](https://github.com/TinkerKit/DmxMaster) library from Tinkerkit. See this sample below for more context.
 
-In our codebase you can see how this is programmed using the [DmxMaster](https://github.com/TinkerKit/DmxMaster) library from Tinkerkit.
+```c
+#include <DmxMaster.h>
+
+DmxMaster.usePin(pin); // Change pin to actual usage
+DmxMaster.maxChannel(4); // brightness + rgb = 4
+
+// Set brightness to full with color red
+DmxMaster.write(1, 255);
+DmxMaster.write(2, 255);
+DmxMaster.write(3, 0);
+DmxMaster.write(4, 0);
+```
+
+**Note: don't forget to place the spotlight into DMX mode by pressing mode until you see "d 0 0 1" and then changing input until you see 4 channels.**
