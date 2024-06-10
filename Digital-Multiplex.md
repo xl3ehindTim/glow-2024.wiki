@@ -7,3 +7,5 @@ The spotlight in use is comprised of 4 channels, each necessary to create our co
 4. Blue
 
 This means that it is important to put the spotlight into DMX mode by pressing mode until you see "d 0 0 1" and then changing input until you see 4 channels.
+
+In our codebase you can see how this is programmed using the [DmxMaster](https://github.com/TinkerKit/DmxMaster) library from Tinkerkit.
